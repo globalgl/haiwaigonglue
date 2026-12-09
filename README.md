@@ -1,2 +1,13 @@
-# haiwaigonglue
-海外华人及留学生必备生活攻略：汇总海外游戏充值、App Store/Google Play 礼品卡购买、国际支付方式避坑指南与数字服务实用教程 | Overseas Top-up &amp; Digital Gift Card Guide.
+# [kacn海外充值平台](https://www.ka-cn.vip/)
+
+海外华人及留学生实用数字消费指南：整理海外充值、礼品卡购买、国际支付避坑与常见使用教程。
+
+## 收录内容
+
+* **海外充值说明**：常见游戏与娱乐平台充值流程及注意事项
+* **礼品卡指南**：App Store / Google Play 等数字礼品卡使用与兑换参考
+* **跨境支付避坑**：账号核对、汇率费率留意及订单排查建议
+
+## 协议
+
+基于 MIT License 开源。
