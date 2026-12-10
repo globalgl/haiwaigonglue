@@ -1,9 +1,18 @@
 <div align="center">
-# KA-CN 海外充值平台 · 海外数字消费指南
-**面向海外华人与留学生的实用攻略合集：海外充值说明、礼品卡指南、跨境支付避坑与实操教程**
-[![状态](https://img.shields.io/badge/状态-持续更新-brightgreen.svg)]()
-[![内容](https://img.shields.io/badge/内容-海外充值%20%26%20礼品卡指南-orange.svg)]()
-[精选文章](#精选文章) · [核心方向](#核心方向) · [快速索引](#快速索引) · [防坑清单](#跨境支付避坑清单)
+  <h1>KA-CN 海外充值平台 · 海外数字消费指南</h1>
+  <p><strong>面向海外华人与留学生的实用攻略合集：海外充值说明、礼品卡指南、跨境支付避坑与实操教程</strong></p>
+  <p>
+    <a href="#开源协议"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+    <img src="https://img.shields.io/badge/Status-Maintained-brightgreen.svg" alt="Status" />
+    <img src="https://img.shields.io/badge/Guide-Overseas%20Top--up%20%26%20Gift%20Cards-orange.svg" alt="Topic" />
+  </p>
+  <p>
+    <a href="#精选文章">精选文章</a> ·
+    <a href="#核心方向">核心方向</a> ·
+    <a href="#快速索引">快速索引</a> ·
+    <a href="#跨境支付避坑清单">防坑清单</a> ·
+    <a href="#参与贡献">参与贡献</a>
+  </p>
 </div>
 
 ---
