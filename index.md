@@ -17,15 +17,63 @@
 
 ---
 
-## 精选文章
+<h2>精选文章</h2>
+<p style="color: #64748b; font-size: 14.5px; margin-bottom: 18px;">
+  持续更新海外充值、平台实测与数字消费指南，点击卡片标题可直接阅读完整内容：
+</p>
 
-> 持续更新海外充值、平台实测与数字消费指南，点击标题可直接阅读完整内容：
+<div style="display: grid; gap: 14px; margin-bottom: 28px;">
 
-| 发布日期 | 文章标题与入口 | 核心内容摘要 | 适用分类 |
-| :--- | :--- | :--- | :--- |
-| `2026-12-09` | **[海外给抖音钻石充值，我用 kacn 实测了一遍](kacn-douyin-review.html)** | 详述海外无国内支付渠道时如何给抖音充值抖币，涵盖下单流程、到账时效及安全注意事项。 | 直播社交 |
-| `2026-12-09` | **[KA-CN 海外充值平台使用与服务指南](ka-cn-guide.html)** *(待替换链接)* | 整理 KA-CN 常见充值业务、结算币种、支付方式对比及订单异常排查思路。 | 平台指南 |
-| `持续更新` | **[美区 / 港区 Apple ID 礼品卡购买与兑换避坑手册](#)** *(待补充)* | 对比正规礼品卡购买渠道，解析账号锁区、兑换报错及余额使用限制。 | 数字礼品卡 |
+  <!-- 文章 1 -->
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
+      <span style="background: #eff6ff; color: #1d4ed8; font-weight: 600; padding: 2px 8px; border-radius: 4px;">直播社交</span>
+      <span>2026-12-09</span>
+    </div>
+    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
+      <!-- 请将下方的 href 替换为你实际的文章文件名，例如 kacn-douyin-review.html -->
+      <a href="kacn-douyin-review.html" style="color: #0f172a; text-decoration: none;">
+        海外给抖音钻石充值，我用 kacn 实测了一遍 &rarr;
+      </a>
+    </div>
+    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
+      详述海外无国内支付渠道时如何给抖音充值抖币，涵盖下单流程、到账时效及安全注意事项。
+    </p>
+  </div>
+
+  <!-- 文章 2 -->
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
+      <span style="background: #f0fdfa; color: #0f766e; font-weight: 600; padding: 2px 8px; border-radius: 4px;">平台指南</span>
+      <span>2026-12-09</span>
+    </div>
+    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
+      <a href="ka-cn-guide.html" style="color: #0f172a; text-decoration: none;">
+        KA-CN 海外充值平台使用与服务指南（待替换链接） &rarr;
+      </a>
+    </div>
+    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
+      整理 KA-CN 常见充值业务、结算币种、支付方式对比及订单异常排查思路。
+    </p>
+  </div>
+
+  <!-- 文章 3 -->
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #d97706; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
+      <span style="background: #fffbeb; color: #b45309; font-weight: 600; padding: 2px 8px; border-radius: 4px;">数字礼品卡</span>
+      <span>持续更新</span>
+    </div>
+    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
+      <a href="#" style="color: #0f172a; text-decoration: none;">
+        美区 / 港区 Apple ID 礼品卡购买与兑换避坑手册（待补充） &rarr;
+      </a>
+    </div>
+    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
+      对比正规礼品卡购买渠道，解析账号锁区、兑换报错及余额使用限制。
+    </p>
+  </div>
+
+</div>
 
 ---
 
