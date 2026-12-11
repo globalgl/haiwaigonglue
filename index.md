@@ -23,6 +23,22 @@
 </p>
 
 <div style="display: grid; gap: 14px; margin-bottom: 28px;">
+  <!-- 新文章 2026-12-11 -->
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #ea580c; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
+      <span style="background: #fff7ed; color: #c2410c; font-weight: 600; padding: 2px 8px; border-radius: 4px;">赛事充值攻略</span>
+      <span>2026-12-11</span>
+    </div>
+    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
+      <a href="douyin-carnival-kacn.html" style="color: #0f172a; text-decoration: none;">
+        抖音嘉年华地区赛总结赛充值攻略：海外用 kacn 备足抖币的完整流程 &rarr;
+      </a>
+    </div>
+    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
+      围绕抖音嘉年华地区赛与总结赛的观赛送礼需求，梳理海外用户如何提前备好抖币、核对账号信息、选择稳妥充值渠道并避开常见坑。
+    </p>
+  </div>
+
 
   <!-- 文章 1 -->
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
