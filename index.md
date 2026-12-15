@@ -23,6 +23,22 @@
 </p>
 
 <div style="display: grid; gap: 14px; margin-bottom: 28px;">
+  <!-- 新文章 2026-12-15 -->
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
+      <span style="background: #f0fdfa; color: #0f766e; font-weight: 600; padding: 2px 8px; border-radius: 4px;">充值实操</span>
+      <span>2026-12-15</span>
+    </div>
+    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
+      <a href="douyincoin-recharge-steps.html" style="color: #0f172a; text-decoration: none;">
+        抖币充值怎么操作：从 App 内入口到到账核对的完整步骤说明 &rarr;
+      </a>
+    </div>
+    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
+      从打开抖音 App 的充值入口开始，逐步说明面额选择、支付确认、账号信息核对与到账自查，帮助第一次在海外充值的用户少走弯路。
+    </p>
+  </div>
+
   <!-- 新文章 2026-12-11 -->
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #ea580c; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
     <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
@@ -54,38 +70,6 @@
     </div>
     <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
       详述海外无国内支付渠道时如何给抖音充值抖币，涵盖下单流程、到账时效及安全注意事项。
-    </p>
-  </div>
-
-  <!-- 文章 2 -->
-  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
-    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
-      <span style="background: #f0fdfa; color: #0f766e; font-weight: 600; padding: 2px 8px; border-radius: 4px;">平台指南</span>
-      <span>2026-12-09</span>
-    </div>
-    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
-      <a href="ka-cn-guide.html" style="color: #0f172a; text-decoration: none;">
-        KA-CN 海外充值平台使用与服务指南（待替换链接） &rarr;
-      </a>
-    </div>
-    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
-      整理 KA-CN 常见充值业务、结算币种、支付方式对比及订单异常排查思路。
-    </p>
-  </div>
-
-  <!-- 文章 3 -->
-  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #d97706; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
-    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
-      <span style="background: #fffbeb; color: #b45309; font-weight: 600; padding: 2px 8px; border-radius: 4px;">数字礼品卡</span>
-      <span>持续更新</span>
-    </div>
-    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
-      <a href="#" style="color: #0f172a; text-decoration: none;">
-        美区 / 港区 Apple ID 礼品卡购买与兑换避坑手册（待补充） &rarr;
-      </a>
-    </div>
-    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
-      对比正规礼品卡购买渠道，解析账号锁区、兑换报错及余额使用限制。
     </p>
   </div>
 
