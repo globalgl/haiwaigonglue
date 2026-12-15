@@ -11,6 +11,7 @@
 ## 最新文章
 
 * [抖音嘉年华地区赛总结赛充值攻略：海外用 kacn 备足抖币的完整流程](douyin-carnival-kacn.html)（2026-12-11）
+* [抖币充值怎么操作：从 App 内入口到到账核对的完整步骤说明](douyincoin-recharge-steps.html)（2026-12-15）
 
 ## 协议
 
