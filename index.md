@@ -23,6 +23,22 @@
 </p>
 
 <div style="display: grid; gap: 14px; margin-bottom: 28px;">
+  <!-- 新文章 2026-12-23 -->
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
+      <span style="background: #fef3c7; color: #b45309; font-weight: 600; padding: 2px 8px; border-radius: 4px;">省钱 Wiki</span>
+      <span>2026-12-23</span>
+    </div>
+    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
+      <a href="sea-taiwan-douyin-carnival-guide-2026.html" style="color: #0f172a; text-decoration: none;">
+        2026 东南亚与中国台湾地区用户给大陆平台充值避坑指南（含抖音嘉年华马币换算表） &rarr;
+      </a>
+    </div>
+    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
+      含抖音热门礼物马币参考表、大马与中国台湾本地支付风控提示，以及快手充值与抖音充值海外「免给密码」的安全底线。
+    </p>
+  </div>
+
   <!-- 新文章 2026-12-15 -->
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
     <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
