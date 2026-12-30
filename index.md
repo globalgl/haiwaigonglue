@@ -23,6 +23,21 @@
 </p>
 
 <div style="display: grid; gap: 14px; margin-bottom: 28px;">
+  <!-- 新文章 2026-12-30 -->
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #1d6fa5; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
+    <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
+      <span style="background: #e8f3fb; color: #1d6fa5; font-weight: 600; padding: 2px 8px; border-radius: 4px;">UID 直充说明</span>
+      <span>2026-12-30</span>
+    </div>
+    <div style="font-size: 17px; font-weight: 700; margin-bottom: 6px;">
+      <a href="bilibili-uid-kacn-zh.html" style="color: #0f172a; text-decoration: none;">
+        B站充值先分清电池、B币和大会员：海外找 UID 的那条路 &rarr;
+      </a>
+    </div>
+    <p style="margin: 0; font-size: 14px; color: #475569; line-height: 1.6;">
+      把电池、B币与大会员的换算和用途摆在一起，附 UID 查找路径、第三方登录限制与到账自查要点。
+    </p>
+  </div>
   <!-- 新文章 2026-12-23 -->
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #b45309; border-radius: 10px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);">
     <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; color: #64748b;">
